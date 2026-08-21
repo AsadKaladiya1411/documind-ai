@@ -1,7 +1,7 @@
 """
 Chat client — uses Groq's free API via OpenAI-compatible SDK.
 Groq is free (no credit card needed): https://console.groq.com
-Model: llama-3.1-8b-instant (fast & free)
+Model: openai/gpt-oss-20b (Groq's supported replacement)
 """
 
 from openai import OpenAI
@@ -19,7 +19,7 @@ client = OpenAI(
     base_url="https://api.groq.com/openai/v1",
 )
 
-CHAT_MODEL = os.getenv("GROQ_CHAT_MODEL", "llama-3.1-8b-instant")
+CHAT_MODEL = os.getenv("GROQ_CHAT_MODEL", "openai/gpt-oss-20b")
 
 
 def ask_with_context(question: str, context_chunks: list, doc_name: str = "the document", doc_id: str = "", user_id: str = "") -> dict:

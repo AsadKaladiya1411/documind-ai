@@ -281,7 +281,7 @@ documind-ai/
 | Variable | Required | Description |
 |----------|----------|-------------|
 | `GROQ_API_KEY` | ✅ | Groq API key (free at console.groq.com) |
-| `GROQ_CHAT_MODEL` | ❌ | LLM model name (default: `llama-3.1-8b-instant`) |
+| `GROQ_CHAT_MODEL` | ❌ | LLM model name (default: `openai/gpt-oss-20b`) |
 | `JWT_SECRET` | ✅ | JWT signing secret (must match frontend) |
 | `MONGODB_URI` | ✅ | MongoDB connection string |
 | `CORS_ORIGINS` | ❌ | Comma-separated allowed origins |
